@@ -1,0 +1,14 @@
+.env
+
+# Python 快取與虛擬環境
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# Jupyter 暫存檔
+.ipynb_checkpoints/
+
+# 原始海量資料（避免將幾十 MB 的 CSV 誤推上 GitHub）
+data_raw/
+data_processed/
