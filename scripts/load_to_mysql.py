@@ -26,7 +26,7 @@ with engine.connect() as conn:
 print("資料庫連線成功！開始準備寫入資料...\n")
 
 # 清理舊資料（依關聯反向清空避免外鍵衝突）
-with engine.begin() as conn:
+with engine.begin() as conn:  # 開啟一個具備 Transaction (交易機制) 的連線，確保出錯時能 Rollback 復原。
     conn.execute(text("SET FOREIGN_KEY_CHECKS = 0;"))
     conn.execute(text("TRUNCATE TABLE fact_prices;"))
     conn.execute(text("TRUNCATE TABLE dim_sets;"))
