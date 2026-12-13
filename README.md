@@ -20,7 +20,7 @@
    - 以盒組編號 `set_num` 作為跨來源主鍵（Primary Key）進行實體對齊與清理。
    - **維度表 (Dimension Tables)**：`dim_sets`、`dim_themes`。
    - **事實表 (Fact Table)**：`fact_prices`。
-   - **分析檢視表 (View)**：建立 `v_lego_analysis`，統一計算每片單價 $\text{PPP} = \frac{\text{retail\_price}}{\text{num\_parts}}$，並定義授權分類標籤 `license_type`（Licensed vs. Original）。
+   - **分析檢視表 (View)**：建立 `v_lego_analysis`，統一計算每片單價 $\text{PPP} = \frac{\text{retail\\_price}}{\text{num\_parts}}$，並定義授權分類標籤 `license_type`（Licensed vs. Original）。
 
 3. **商業智慧視覺化 (Power BI)**：
    - 設計 3 頁互動式商業分析儀表板，解決巨量圖片自適應展示與多維度聯動交叉篩選。
